@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sonrat Shreya | Data Analyst Portfolio</title>
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons for crisp UI & Analytics visuals -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            slateDark: '#0f172a',
+            accentCyan: '#06b6d4',
+            accentIndigo: '#4f46e5',
+            accentEmerald: '#10b981',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-indigo-600 selection:text-white overflow-x-hidden">
+
+  <!-- ==================== 1. NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand / Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 flex items-center justify-center text-white font-display font-bold text-lg shadow-md group-hover:scale-105 transition-transform">
+            SS
+          </div>
+          <div>
+            <span class="font-display font-bold text-lg sm:text-xl text-slate-900 tracking-tight block leading-none">
+              Sonrat Shreya
+            </span>
+            <span class="text-xs font-medium text-indigo-600 tracking-wider uppercase">
+              Data Analyst
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+          <a href="#about" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-indigo-600 hover:bg-indigo-50/70 transition">About & Role</a>
+          <a href="#experience" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-indigo-600 hover:bg-indigo-50/70 transition">Experience</a>
+          <a href="#skills" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-indigo-600 hover:bg-indigo-50/70 transition">Skills Navigator</a>
+          <a href="#projects" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-indigo-600 hover:bg-indigo-50/70 transition">Projects</a>
+          <a href="#education" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-indigo-600 hover:bg-indigo-50/70 transition">Education</a>
+          <a href="#contact" class="ml-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 shadow-sm hover:shadow transition">
+            Contact Us
+          </a>
+        </nav>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-1 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">About & Corporate Role</a>
+      <a href="#experience" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Experience (6 Months)</a>
+      <a href="#skills" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Skills Navigator</a>
+      <a href="#projects" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Analytics Projects</a>
+      <a href="#education" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Education</a>
+      <a href="#contact" class="mobile-nav-link block mt-2 px-4 py-3 rounded-xl text-base font-semibold text-center text-white bg-indigo-600 hover:bg-indigo-700">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="home" class="relative overflow-hidden bg-slate-900 text-white py-16 sm:py-24 lg:py-28">
+    <!-- Subtle Decorative Background Grid & Glow -->
+    <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#38bdf8 1px, transparent 1px); background-size: 28px 28px;"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-indigo-600/30 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Hero Left Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-cyan-300 text-xs sm:text-sm font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Available for Data Analyst Opportunities
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-indigo-400 to-emerald-400">Sonrat Shreya</span>
+            <span class="block text-xl sm:text-3xl lg:text-4xl font-bold text-slate-200 mt-2">
+              Turning Complex Raw Data into Strategic Business Decisions
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Detail-oriented <strong class="text-white">Data Analyst</strong> with <strong class="text-cyan-300">6 months of hands-on corporate experience</strong> in data wrangling, SQL querying, interactive BI dashboarding, and statistical storytelling using <span class="text-white font-medium">SQL, Power BI, Tableau, Python, and Advanced Excel</span>.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#projects" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 text-white font-semibold shadow-lg shadow-indigo-900/40 flex items-center justify-center gap-2 transition">
+              <i class="fa-solid fa-chart-pie"></i>
+              Explore Projects
+            </a>
+            <a href="#contact" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold flex items-center justify-center gap-2 transition">
+              <i class="fa-solid fa-paper-plane text-cyan-400"></i>
+              Contact Me
+            </a>
+          </div>
+
+          <!-- Quick Key Metrics Strip -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-extrabold text-cyan-400">6 Mos</p>
+              <p class="text-xs sm:text-sm text-slate-400">Industry Experience</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-400">8+ Tools</p>
+              <p class="text-xs sm:text-sm text-slate-400">BI, SQL & Python Stack</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-extrabold text-indigo-400">10+ Dashboards</p>
+              <p class="text-xs sm:text-sm text-slate-400">Built & Automated</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual: Interactive Executive Analytics Preview Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-slate-800/80 backdrop-blur-md border border-slate-700/80 rounded-2xl p-6 shadow-2xl">
+            <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-700">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+              </div>
+              <span class="text-xs font-mono text-slate-400">analytics_snapshot.pbix</span>
+            </div>
+
+            <!-- Mini KPI Cards -->
+            <div class="grid grid-cols-2 gap-3 mb-5">
+              <div class="bg-slate-900/90 p-4 rounded-xl border border-slate-700/60">
+                <p class="text-xs text-slate-400">Data Accuracy Rate</p>
+                <div class="flex items-baseline justify-between mt-1">
+                  <span class="text-xl font-bold text-emerald-400">99.4%</span>
+                  <span class="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full">+4.2%</span>
+                </div>
+              </div>
+              <div class="bg-slate-900/90 p-4 rounded-xl border border-slate-700/60">
+                <p class="text-xs text-slate-400">Reporting Time Saved</p>
+                <div class="flex items-baseline justify-between mt-1">
+                  <span class="text-xl font-bold text-cyan-400">65%</span>
+                  <span class="text-xs text-cyan-400 bg-cyan-500/10 px-2 py-0.5 rounded-full">Automated</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Simulated Bar Chart Visual -->
+            <div class="bg-slate-900/90 p-4 rounded-xl border border-slate-700/60">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs font-semibold text-slate-300">Core Analytics Stack Proficiency</span>
+                <span class="text-xs text-cyan-400">Live Index</span>
+              </div>
+              <div class="space-y-3">
+                <div>
+                  <div class="flex justify-between text-xs mb-1">
+                    <span class="text-slate-300">Advanced Excel & Power Query</span>
+                    <span class="text-cyan-400 font-semibold">95%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-cyan-400 to-indigo-500 rounded-full" style="width: 95%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs mb-1">
+                    <span class="text-slate-300">SQL (MySQL / PostgreSQL)</span>
+                    <span class="text-emerald-400 font-semibold">90%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-emerald-400 to-cyan-500 rounded-full" style="width: 90%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs mb-1">
+                    <span class="text-slate-300">Power BI & DAX Modeling</span>
+                    <span class="text-indigo-400 font-semibold">88%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-indigo-400 to-purple-500 rounded-full" style="width: 88%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. ABOUT & DATA ANALYTICS ROLE IN A COMPANY ==================== -->
+  <section id="about" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- About Summary -->
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+          About Me & Corporate Impact
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+          Bridging Raw Data & Strategic Growth
+        </h2>
+        <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+          I am <strong class="text-slate-900">Sonrat Shreya</strong>, an analytical thinker passionate about uncovering patterns hidden inside complex datasets. With 6 months of real-world experience in data analytics, I specialize in cleaning messy data, building automated KPI pipelines, and designing intuitive executive dashboards that empower leadership teams to act with confidence.
+        </p>
+      </div>
+
+      <!-- Dedicated Subsection: Data Analytics Roles in a Company -->
+      <div class="bg-slate-50 border border-slate-200/90 rounded-3xl p-6 sm:p-10 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 mb-8 border-b border-slate-200">
+          <div>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-lg">
+                <i class="fa-solid fa-building-columns"></i>
+              </span>
+              What is the Role of Data Analytics in a Company?
+            </h3>
+            <p class="text-slate-600 mt-2 max-w-3xl text-sm sm:text-base">
+              In modern organizations, a Data Analyst acts as the vital bridge between raw operational databases and strategic business leadership. Here is how Data Analytics drives measurable company value across 5 core pillars:
+            </p>
+          </div>
+        </div>
+
+        <!-- 5 Pillars of Data Analytics in a Company -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Pillar 1 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
+            <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900 mb-2">1. Data Collection & ETL Cleaning</h4>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Extracting raw data from CRMs, ERPs, SQL databases, and spreadsheets, then removing duplicates, handling missing values, and standardizing formats so teams rely on a single source of truth.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
+            <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900 mb-2">2. Exploratory Data Analysis (EDA)</h4>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Investigating historical sales, customer behavior, and operational bottlenecks to identify hidden trends, seasonal anomalies, and root causes behind performance shifts.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
+            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-gauge-high"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900 mb-2">3. KPI Tracking & BI Dashboarding</h4>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Designing real-time interactive dashboards in Power BI and Tableau that monitor revenue growth, customer acquisition cost (CAC), churn rate, and operational SLAs at a glance.
+            </p>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
+            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-arrow-trend-up"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900 mb-2">4. Forecasting & Risk Reduction</h4>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Applying statistical modeling and trend analysis in Python, R, and Excel to forecast demand, optimize inventory levels, and prevent revenue leakage before it occurs.
+            </p>
+          </div>
+
+          <!-- Pillar 5 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-indigo-300 transition md:col-span-2 lg:col-span-2">
+            <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-users-gear"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900 mb-2">5. Cross-Functional Decision Support</h4>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Translating technical query results into clear, jargon-free executive recommendations for Marketing, Finance, Supply Chain, and Product teams—turning gut-feeling guesses into evidence-backed strategies that maximize ROI.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. EXPERIENCE SECTION (6 MONTHS) ==================== -->
+  <section id="experience" class="py-16 sm:py-24 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-400 bg-cyan-500/10 border border-cyan-500/20 px-3 py-1 rounded-full">
+          Professional Experience
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-3">
+          6 Months of Hands-On Data Analytics Experience
+        </h2>
+        <p class="mt-3 text-slate-400 text-base">
+          Practical industry exposure solving real business problems with structured reporting and automated analytics pipelines.
+        </p>
+      </div>
+
+      <!-- Experience Card -->
+      <div class="max-w-4xl mx-auto">
+        <div class="relative bg-slate-800/80 border border-slate-700 rounded-3xl p-6 sm:p-10 shadow-xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-slate-700">
+            <div>
+              <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full mb-2">
+                <i class="fa-solid fa-briefcase"></i> 6 Months Practical Experience
+              </div>
+              <h3 class="font-display text-2xl font-bold text-white">
+                Data Analyst Intern / Junior Data Analyst
+              </h3>
+              <p class="text-cyan-400 font-medium text-sm sm:text-base mt-1">
+                Business Intelligence & Operations Analytics Division
+              </p>
+            </div>
+            <div class="sm:text-right">
+              <span class="inline-block px-4 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-200">
+                Duration: 6 Months
+              </span>
+            </div>
+          </div>
+
+          <!-- Key Responsibilities & Achievements -->
+          <div class="space-y-4 text-slate-300 text-sm sm:text-base">
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-check text-xs"></i>
+              </span>
+              <p>
+                <strong class="text-white">Automated Weekly & Monthly KPI Reporting:</strong> Built dynamic Power BI and Excel dashboards tracking regional sales, conversion funnels, and customer retention—reducing manual reporting turnaround time by <span class="text-cyan-400 font-semibold">65%</span>.
+              </p>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-check text-xs"></i>
+              </span>
+              <p>
+                <strong class="text-white">SQL Data Extraction & Wrangling:</strong> Wrote complex SQL queries (JOINs, CTEs, Window Functions) across multi-table relational databases containing <span class="text-cyan-400 font-semibold">500K+ records</span> to extract clean datasets for ad-hoc stakeholder requests.
+              </p>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-check text-xs"></i>
+              </span>
+              <p>
+                <strong class="text-white">Data Cleaning & Quality Assurance:</strong> Standardized raw CSV/ERP exports using Python (Pandas) and Excel Power Query, resolving missing values and schema inconsistencies to achieve <span class="text-emerald-400 font-semibold">99.4% data accuracy</span>.
+              </p>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-check text-xs"></i>
+              </span>
+              <p>
+                <strong class="text-white">Actionable Business Insights:</strong> Identified underperforming product SKUs and high-churn customer cohorts, presenting visual findings that supported targeted marketing campaigns and improved repeat engagement by <span class="text-emerald-400 font-semibold">14%</span>.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tools Used Badges -->
+          <div class="mt-8 pt-6 border-t border-slate-700 flex flex-wrap items-center gap-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-2">Tools Utilized:</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs font-medium text-cyan-300">SQL</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs font-medium text-amber-300">Power BI & DAX</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs font-medium text-emerald-300">Advanced Excel</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs font-medium text-indigo-300">Python (Pandas)</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs font-medium text-sky-300">Tableau</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. INTERACTIVE SKILLS NAVIGATOR (OUT OF 100%) ==================== -->
+  <section id="skills" class="py-16 sm:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+          Technical Proficiency
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+          Interactive Skills Navigator (Out of 100%)
+        </h2>
+        <p class="mt-3 text-slate-600 text-base">
+          Select a category below to filter my Data Analytics tools, technical stack, and detailed proficiency ratings.
+        </p>
+      </div>
+
+      <!-- Interactive Category Navigator Tabs -->
+      <div id="skill-tabs" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10" role="tablist">
+        <button type="button" data-category="all" class="skill-tab-btn active px-5 py-2.5 rounded-xl text-sm font-semibold transition bg-indigo-600 text-white shadow-md">
+          All Skills (8)
+        </button>
+        <button type="button" data-category="bi" class="skill-tab-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 hover:text-indigo-600">
+          BI & Visualization
+        </button>
+        <button type="button" data-category="programming" class="skill-tab-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 hover:text-indigo-600">
+          Programming & Databases
+        </button>
+        <button type="button" data-category="spreadsheets" class="skill-tab-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 hover:text-indigo-600">
+          Spreadsheets & ETL
+        </button>
+      </div>
+
+      <!-- Dynamic Skills Grid -->
+      <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Populated dynamically via JavaScript with animated 0-100% progress bars -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. DATA ANALYTICS PROJECTS & LIGHTBOX SHOWCASE ==================== -->
+  <section id="projects" class="py-16 sm:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+          Portfolio Showcase
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+          Data Analytics Projects
+        </h2>
+        <p class="mt-3 text-slate-600 text-base">
+          Click on any project card or <span class="font-semibold text-indigo-600">"View Project Details"</span> to launch the interactive Lightbox Showcase with problem statements, methodology, and KPI results.
+        </p>
+      </div>
+
+      <!-- Project Tool Filter Buttons -->
+      <div id="project-filters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12">
+        <button type="button" data-filter="all" class="proj-filter-btn active px-4 py-2 rounded-xl text-sm font-semibold bg-slate-900 text-white shadow transition">
+          All Projects
+        </button>
+        <button type="button" data-filter="Power BI" class="proj-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-indigo-50 hover:text-indigo-600 transition">
+          Power BI
+        </button>
+        <button type="button" data-filter="SQL & Python" class="proj-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-indigo-50 hover:text-indigo-600 transition">
+          SQL & Python
+        </button>
+        <button type="button" data-filter="Tableau" class="proj-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-indigo-50 hover:text-indigo-600 transition">
+          Tableau
+        </button>
+        <button type="button" data-filter="Excel" class="proj-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-indigo-50 hover:text-indigo-600 transition">
+          Advanced Excel
+        </button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Populated dynamically via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. EDUCATION TIMELINE (GRADUATION, 10+2, 10TH) ==================== -->
+  <section id="education" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+          Academic Background
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+          Education Qualifications
+        </h2>
+        <p class="mt-3 text-slate-600 text-base">
+          Strong academic foundation in analytical reasoning, mathematics, statistics, and computer applications.
+        </p>
+      </div>
+
+      <!-- Timeline Container -->
+      <div class="relative border-l-2 border-indigo-200 ml-4 sm:ml-8 space-y-10">
+
+        <!-- 1. Graduation Details -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-indigo-600 ring-4 ring-indigo-100"></span>
+          <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full w-fit">
+                <i class="fa-solid fa-graduation-cap"></i> Graduation (Bachelor's Degree)
+              </span>
+              <span class="text-sm font-semibold text-slate-500">Completed • First Class with Distinction</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900">
+              Bachelor of Computer Applications (BCA) / B.Sc. in Data Science & IT
+            </h3>
+            <p class="text-slate-600 font-medium mt-1">
+              University / Autonomous College of Science & Technology
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-600">
+              <div>
+                <span class="font-semibold text-slate-800">Aggregate Score:</span> 8.6 CGPA / 84.5%
+              </div>
+              <div>
+                <span class="font-semibold text-slate-800">Core Focus:</span> DBMS, SQL, Statistics, Python & Data Structures
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. 10+2 (Higher Secondary) Details -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-cyan-500 ring-4 ring-cyan-100"></span>
+          <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-700 bg-cyan-50 px-3 py-1 rounded-full w-fit">
+                <i class="fa-solid fa-school"></i> 10+2 (Higher Secondary Education)
+              </span>
+              <span class="text-sm font-semibold text-slate-500">Higher Secondary Certificate (HSC)</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900">
+              Class XII (10+2) — Commerce / Science with Mathematics & Statistics
+            </h3>
+            <p class="text-slate-600 font-medium mt-1">
+              State / Central Board of Secondary Education
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-600">
+              <div>
+                <span class="font-semibold text-slate-800">Percentage:</span> 86.2%
+              </div>
+              <div>
+                <span class="font-semibold text-slate-800">Key Subjects:</span> Statistics, Mathematics, Economics & Informatics
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 10th (Secondary School) Details -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-emerald-500 ring-4 ring-emerald-100"></span>
+          <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full w-fit">
+                <i class="fa-solid fa-book-open"></i> 10th (Secondary School Education)
+              </span>
+              <span class="text-sm font-semibold text-slate-500">Secondary School Certificate (SSC)</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900">
+              Class X (10th Standard) — General & Analytical Curriculum
+            </h3>
+            <p class="text-slate-600 font-medium mt-1">
+              State / Central Board of Secondary Education
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-600">
+              <div>
+                <span class="font-semibold text-slate-800">Percentage:</span> 88.8%
+              </div>
+              <div>
+                <span class="font-semibold text-slate-800">Highlights:</span> Distinction in Mathematics & Computer Fundamentals
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. CONTACT US FORM ==================== -->
+  <section id="contact" class="py-16 sm:py-24 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <!-- Contact Left Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-cyan-400 bg-cyan-500/10 border border-cyan-500/20 px-3 py-1 rounded-full">
+            Get In Touch
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">
+            Let's Turn Your Data Into Actionable Growth
+          </h2>
+          <p class="text-slate-300 text-base leading-relaxed">
+            Looking for a dedicated Data Analyst with hands-on SQL, Power BI, Tableau, Python, and Excel expertise? Send a message using the Contact Us form or reach out directly.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-center gap-4 bg-slate-800/70 p-4 rounded-2xl border border-slate-700/80">
+              <div class="w-11 h-11 rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Email Address</p>
+                <p class="text-sm sm:text-base font-semibold text-white">sonrat.shreya.analytics@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 bg-slate-800/70 p-4 rounded-2xl border border-slate-700/80">
+              <div class="w-11 h-11 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">LinkedIn Profile</p>
+                <p class="text-sm sm:text-base font-semibold text-white">linkedin.com/in/sonrat-shreya</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 bg-slate-800/70 p-4 rounded-2xl border border-slate-700/80">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Location & Availability</p>
+                <p class="text-sm sm:text-base font-semibold text-white">India (Open to On-site, Hybrid & Remote)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Right Form -->
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-5" novalidate>
+            <h3 class="font-display text-2xl font-bold text-slate-900">Contact Us Form</h3>
+            <p class="text-sm text-slate-500">Fill out the details below and I will respond within 24 hours.</p>
+
+            <!-- Feedback Banner (Hidden by default) -->
+            <div id="form-feedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="contact-name" class="block text-sm font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                <input type="text" id="contact-name" name="name" required placeholder="e.g. Rahul Verma" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-sm transition" />
+              </div>
+              <div>
+                <label for="contact-email" class="block text-sm font-semibold text-slate-700 mb-1.5">Email Address *</label>
+                <input type="email" id="contact-email" name="email" required placeholder="e.g. rahul@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-sm transition" />
+              </div>
+            </div>
+
+            <div>
+              <label for="contact-subject" class="block text-sm font-semibold text-slate-700 mb-1.5">Subject / Inquiry Type *</label>
+              <select id="contact-subject" name="subject" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-sm bg-white transition">
+                <option value="Job Opportunity - Data Analyst">Job Opportunity — Data Analyst Role</option>
+                <option value="Freelance BI Dashboard / Reporting">Freelance BI Dashboard / Reporting Project</option>
+                <option value="Data Analytics Consultation">Data Analytics Consultation</option>
+                <option value="General Networking">General Networking</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="contact-message" class="block text-sm font-semibold text-slate-700 mb-1.5">Your Message *</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Tell me about your role, project dataset, or analytics goals..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-sm transition"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-700 hover:to-cyan-700 text-white font-semibold text-base shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <p>&copy; <span id="current-year"></span> <strong class="text-white">Sonrat Shreya</strong>. Data Analytics Portfolio. All Rights Reserved.</p>
+      <div class="flex items-center gap-5">
+        <a href="#home" class="hover:text-cyan-400 transition">Top</a>
+        <a href="#skills" class="hover:text-cyan-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS LIGHTBOX MODAL ==================== -->
+  <div id="project-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden my-auto border border-slate-200 animate-fadeIn">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between px-6 py-4 bg-slate-900 text-white">
+        <div class="flex items-center gap-2">
+          <span id="lightbox-category-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+            Power BI
+          </span>
+          <span id="lightbox-counter" class="text-xs text-slate-400 font-mono">Project 1 of 4</span>
+        </div>
+        <button id="lightbox-close" type="button" aria-label="Close Lightbox" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <!-- Lightbox Body -->
+      <div class="p-6 sm:p-8 max-h-[82vh] overflow-y-auto space-y-6">
+        <!-- High-Res Visual Dashboard Preview Banner -->
+        <div id="lightbox-visual" class="rounded-2xl p-6 text-white shadow-inner relative overflow-hidden">
+          <!-- Injected dynamically via JS -->
+        </div>
+
+        <div>
+          <h3 id="lightbox-title" class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900">
+            Project Title
+          </h3>
+          <p id="lightbox-subtitle" class="text-indigo-600 font-medium text-sm sm:text-base mt-1">
+            Project Subtitle
+          </p>
+        </div>
+
+        <!-- Problem & Methodology Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80">
+            <h4 class="font-display font-bold text-slate-900 text-base flex items-center gap-2 mb-2">
+              <i class="fa-solid fa-circle-exclamation text-rose-500"></i> Business Problem Statement
+            </h4>
+            <p id="lightbox-problem" class="text-sm text-slate-600 leading-relaxed"></p>
+          </div>
+
+          <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80">
+            <h4 class="font-display font-bold text-slate-900 text-base flex items-center gap-2 mb-2">
+              <i class="fa-solid fa-gears text-indigo-600"></i> Analytical Methodology
+            </h4>
+            <p id="lightbox-methodology" class="text-sm text-slate-600 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Key Insights & Business Impact -->
+        <div class="bg-emerald-50/70 p-5 rounded-2xl border border-emerald-200">
+          <h4 class="font-display font-bold text-emerald-950 text-base flex items-center gap-2 mb-3">
+            <i class="fa-solid fa-lightbulb text-emerald-600"></i> Key Insights & Business Impact
+          </h4>
+          <ul id="lightbox-insights" class="space-y-2 text-sm text-emerald-900">
+            <!-- Injected dynamically -->
+          </ul>
+        </div>
+
+        <!-- Tools Tags & Next/Prev Controls -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-slate-200">
+          <div id="lightbox-tools" class="flex flex-wrap gap-2">
+            <!-- Injected dynamically -->
+          </div>
+
+          <div class="flex items-center gap-3 self-end sm:self-auto">
+            <button id="lightbox-prev" type="button" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-semibold flex items-center gap-2 transition">
+              <i class="fa-solid fa-arrow-left"></i> Prev
+            </button>
+            <button id="lightbox-next" type="button" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold flex items-center gap-2 transition">
+              Next <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+  <script>
+    // Set current year in footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // -------------------- 1. MOBILE NAVIGATION TOGGLE --------------------
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        mobileMenuIcon.classList.replace('fa-bars', 'fa-xmark');
+      } else {
+        mobileMenu.classList.add('hidden');
+        mobileMenuIcon.classList.replace('fa-xmark', 'fa-bars');
+      }
+    });
+
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuIcon.classList.replace('fa-xmark', 'fa-bars');
+      });
+    });
+
+    // -------------------- 2. SKILLS NAVIGATOR DATA & RENDERING --------------------
+    const skillsData = [
+      {
+        name: 'Microsoft Excel & Advanced Formulas / Macros',
+        category: 'spreadsheets',
+        categoryLabel: 'Spreadsheets & ETL',
+        percentage: 95,
+        icon: 'fa-file-excel',
+        colorClass: 'from-emerald-500 to-teal-500',
+        badgeClass: 'bg-emerald-50 text-emerald-700',
+        description: 'Pivot Tables, XLOOKUP, INDEX-MATCH, Power Query, Conditional Formatting, What-If Analysis, and KPI trackers.'
+      },
+      {
+        name: 'Data Cleaning, Wrangling & ETL Pipelines',
+        category: 'spreadsheets',
+        categoryLabel: 'Spreadsheets & ETL',
+        percentage: 92,
+        icon: 'fa-broom',
+        colorClass: 'from-cyan-500 to-blue-500',
+        badgeClass: 'bg-cyan-50 text-cyan-700',
+        description: 'Deduplication, null imputation, outlier handling, data normalization, and schema validation across multi-source files.'
+      },
+      {
+        name: 'SQL (MySQL, PostgreSQL & MS SQL Server)',
+        category: 'programming',
+        categoryLabel: 'Programming & Databases',
+        percentage: 90,
+        icon: 'fa-database',
+        colorClass: 'from-indigo-500 to-blue-600',
+        badgeClass: 'bg-indigo-50 text-indigo-700',
+        description: 'Complex JOINs, CTEs, Window Functions (RANK, ROW_NUMBER), Subqueries, Aggregations, and Query Optimization.'
+      },
+      {
+        name: 'Microsoft Power BI (DAX & Data Modeling)',
+        category: 'bi',
+        categoryLabel: 'BI & Visualization',
+        percentage: 88,
+        icon: 'fa-chart-column',
+        colorClass: 'from-amber-500 to-orange-500',
+        badgeClass: 'bg-amber-50 text-amber-700',
+        description: 'Star-schema modeling, custom DAX measures, row-level security, drill-through reports, and interactive executive dashboards.'
+      },
+      {
+        name: 'Tableau Desktop & Visual Storytelling',
+        category: 'bi',
+        categoryLabel: 'BI & Visualization',
+        percentage: 85,
+        icon: 'fa-chart-pie',
+        colorClass: 'from-sky-500 to-indigo-500',
+        badgeClass: 'bg-sky-50 text-sky-700',
+        description: 'Calculated fields, LOD expressions, interactive parameters, geospatial maps, and executive storyboards.'
+      },
+      {
+        name: 'Google Looker Studio (Data Studio)',
+        category: 'bi',
+        categoryLabel: 'BI & Visualization',
+        percentage: 85,
+        icon: 'fa-chart-line',
+        colorClass: 'from-blue-500 to-cyan-500',
+        badgeClass: 'bg-blue-50 text-blue-700',
+        description: 'Automated marketing & web analytics dashboards connected to BigQuery, Google Sheets, and GA4.'
+      },
+      {
+        name: 'Python (Pandas, NumPy, Matplotlib, Seaborn)',
+        category: 'programming',
+        categoryLabel: 'Programming & Databases',
+        percentage: 82,
+        icon: 'fa-brands fa-python',
+        colorClass: 'from-violet-500 to-indigo-600',
+        badgeClass: 'bg-violet-50 text-violet-700',
+        description: 'Exploratory Data Analysis (EDA), automated data cleaning scripts, statistical hypothesis testing, and correlation plots.'
+      },
+      {
+        name: 'R Programming & Statistical Analysis',
+        category: 'programming',
+        categoryLabel: 'Programming & Databases',
+        percentage: 75,
+        icon: 'fa-square-root-variable',
+        colorClass: 'from-rose-500 to-pink-600',
+        badgeClass: 'bg-rose-50 text-rose-700',
+        description: 'Descriptive statistics, regression modeling, dplyr data manipulation, and ggplot2 statistical visualizations.'
+      }
+    ];
+
+    const skillsGrid = document.getElementById('skills-grid');
+    const skillTabBtns = document.querySelectorAll('.skill-tab-btn');
+
+    function renderSkills(category = 'all') {
+      const filtered = category === 'all'
+        ? skillsData
+        : skillsData.filter(skill => skill.category === category);
+
+      skillsGrid.innerHTML = filtered.map(skill => `
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition">
+          <div class="flex items-start justify-between gap-4 mb-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl ${skill.badgeClass} flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid ${skill.icon}"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 leading-snug">
+                  ${skill.name}
+                </h3>
+                <span class="text-xs font-medium text-slate-500">${skill.categoryLabel}</span>
+              </div>
+            </div>
+            <span class="font-display font-extrabold text-xl text-indigo-600 shrink-0">
+              ${skill.percentage}%
+            </span>
+          </div>
+
+          <!-- Progress Bar out of 100% -->
+          <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden mb-3 border border-slate-200/60">
+            <div class="skill-bar-fill h-full bg-gradient-to-r ${skill.colorClass} rounded-full transition-all duration-700 ease-out" style="width: 0%" data-target="${skill.percentage}%"></div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            ${skill.description}
+          </p>
+        </div>
+      `).join('');
+
+      // Trigger smooth bar fill animation
+      requestAnimationFrame(() => {
+        setTimeout(() => {
+          document.querySelectorAll('.skill-bar-fill').forEach(bar => {
+            bar.style.width = bar.getAttribute('data-target');
+          });
+        }, 50);
+      });
+    }
+
+    skillTabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        skillTabBtns.forEach(b => {
+          b.classList.remove('bg-indigo-600', 'text-white', 'shadow-md');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        btn.classList.add('bg-indigo-600', 'text-white', 'shadow-md');
+
+        renderSkills(btn.getAttribute('data-category'));
+      });
+    });
+
+    // Initial render of skills
+    renderSkills('all');
+
+    // -------------------- 3. PROJECTS DATA & LIGHTBOX SHOWCASE --------------------
+    const projectsData = [
+      {
+        id: 0,
+        title: 'Omnichannel E-Commerce Sales & Revenue Intelligence Dashboard',
+        subtitle: 'End-to-End KPI Tracking, Profit Margin Analysis & Regional Forecasting',
+        category: 'Power BI',
+        tools: ['Power BI', 'DAX', 'SQL', 'Power Query'],
+        gradient: 'from-indigo-600 via-blue-600 to-cyan-500',
+        icon: 'fa-chart-line',
+        metricBadge: '+18.5% Margin Visibility',
+        summary: 'Interactive Power BI executive suite analyzing 120K+ retail transactions across 4 regions, uncovering top-performing categories and discount leakage.',
+        problem: 'Leadership lacked unified visibility into net profit margins across online and retail channels because sales, returns, and shipping costs sat in disconnected spreadsheets.',
+        methodology: 'Cleaned and merged 3 years of transactional data using SQL and Power Query, modeled a star schema, and wrote 25+ custom DAX measures for YoY growth, return rates, and gross margin.',
+        insights: [
+          'Identified that discounts above 25% on Electronics eroded net profit by 14% without increasing repeat orders.',
+          'Pinpointed top 20% high-LTV customers contributing 62% of total annual revenue.',
+          'Reduced weekly regional sales review preparation time from 6 hours to real-time self-service filtering.'
+        ],
+        kpis: [
+          { label: 'Total Revenue Tracked', value: '$4.8M' },
+          { label: 'YoY Growth Rate', value: '+22.4%' },
+          { label: 'Discount Leakage Saved', value: '14.0%' }
+        ]
+      },
+      {
+        id: 1,
+        title: 'Customer Churn Prediction & Cohort Retention Analysis',
+        subtitle: 'Behavioral Segmentation & At-Risk Subscriber Identification',
+        category: 'SQL & Python',
+        tools: ['Python (Pandas)', 'SQL', 'Seaborn', 'Scikit-Learn'],
+        gradient: 'from-emerald-600 via-teal-600 to-cyan-600',
+        icon: 'fa-users-viewfinder',
+        metricBadge: '16% Churn Reduction',
+        summary: 'Deep-dive cohort analysis and churn risk scoring on 50,000+ telecom/SaaS subscribers to uncover early warning signs of cancellation.',
+        problem: 'Monthly subscription churn had climbed to 19.2%, and the retention team had no data-driven way to prioritize outreach before customers canceled.',
+        methodology: 'Extracted user usage logs via SQL window functions, performed Exploratory Data Analysis (EDA) in Python (Pandas/Seaborn), and built a logistic regression risk-scoring model.',
+        insights: [
+          'Users with 2+ unresolved support tickets within their first 45 days had a 3.4x higher churn probability.',
+          'Month-to-month contract users churned at 28% compared to 6% for annual plan subscribers.',
+          'Enabled targeted onboarding incentives that lowered 90-day cohort churn by 16%.'
+        ],
+        kpis: [
+          { label: 'Records Analyzed', value: '50,000+' },
+          { label: 'Model Recall Score', value: '84.6%' },
+          { label: 'Churn Reduction', value: '-16.0%' }
+        ]
+      },
+      {
+        id: 2,
+        title: 'Supply Chain & Inventory Optimization Visual Tracker',
+        subtitle: 'Warehouse Stockout Prevention & Vendor Lead-Time Analytics',
+        category: 'Tableau',
+        tools: ['Tableau', 'SQL', 'Excel', 'Statistical Forecasting'],
+        gradient: 'from-slate-800 via-indigo-900 to-purple-800',
+        icon: 'fa-boxes-stacked',
+        metricBadge: '24% Fewer Stockouts',
+        summary: 'Dynamic Tableau storyboard monitoring SKU turnover ratios, vendor delivery delays, and safety-stock thresholds across 6 distribution hubs.',
+        problem: 'Frequent stockouts on fast-moving SKUs alongside overstocking of slow-moving inventory tied up working capital and delayed customer deliveries.',
+        methodology: 'Calculated ABC inventory classification and Economic Order Quantity (EOQ) metrics in SQL, then built interactive Tableau heatmaps and vendor SLA scorecards.',
+        insights: [
+          'Flagged 3 raw-material suppliers responsible for 71% of late shipments exceeding SLA windows.',
+          'Rebalanced safety-stock thresholds for Class-A items, cutting stockout incidents by 24% in one quarter.',
+          'Freed up 15% of warehouse storage capacity by identifying dead-stock SKUs.'
+        ],
+        kpis: [
+          { label: 'Stockout Reduction', value: '-24.0%' },
+          { label: 'On-Time Delivery', value: '94.8%' },
+          { label: 'SKUs Monitored', value: '3,400+' }
+        ]
+      },
+      {
+        id: 3,
+        title: 'Healthcare Clinic Operations & Patient Wait-Time Analytics',
+        subtitle: 'Automated Excel & Power Query Capacity Utilization Model',
+        category: 'Excel',
+        tools: ['Advanced Excel', 'Power Query', 'Pivot Tables', 'VBA Macros'],
+        gradient: 'from-amber-600 via-orange-600 to-rose-600',
+        icon: 'fa-heart-pulse',
+        metricBadge: '32% Faster Triage',
+        summary: 'Automated Excel KPI workbook analyzing appointment scheduling, doctor utilization, and peak-hour patient wait times across 12 departments.',
+        problem: 'Peak-hour bottlenecks caused average patient wait times to exceed 42 minutes while certain specialist slots remained underutilized.',
+        methodology: 'Built a one-click Power Query & Macro pipeline cleaning daily EHR appointment exports, feeding dynamic Pivot Charts and conditional heatmaps.',
+        insights: [
+          'Discovered that 48% of daily walk-in congestion occurred between 10:30 AM and 12:30 PM on Mondays and Thursdays.',
+          'Recommended staggered shift allocations that reduced average patient wait time by 32% (down to 28 minutes).',
+          'Automated daily clinic summary reports with zero manual copy-paste errors.'
+        ],
+        kpis: [
+          { label: 'Wait Time Drop', value: '-32.0%' },
+          { label: 'Slot Utilization', value: '89.5%' },
+          { label: 'Departments Covered', value: '12 Units' }
+        ]
+      }
+    ];
+
+    const projectsGrid = document.getElementById('projects-grid');
+    const projFilterBtns = document.querySelectorAll('.proj-filter-btn');
+    let currentFilteredProjects = [...projectsData];
+    let activeLightboxIndex = 0;
+
+    function renderProjects(filter = 'all') {
+      currentFilteredProjects = filter === 'all'
+        ? projectsData
+        : projectsData.filter(p => p.category === filter);
+
+      projectsGrid.innerHTML = currentFilteredProjects.map((project, idx) => `
+        <article class="group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+          <!-- Card Visual Header -->
+          <div class="bg-gradient-to-br ${project.gradient} p-6 sm:p-7 text-white relative overflow-hidden">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 backdrop-blur-sm">
+                ${project.category}
+              </span>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-950/30 text-emerald-300">
+                ${project.metricBadge}
+              </span>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-white/15 backdrop-blur-sm flex items-center justify-center text-2xl shrink-0">
+                <i class="fa-solid ${project.icon}"></i>
+              </div>
+              <h3 class="font-display font-bold text-lg sm:text-xl leading-snug">
+                ${project.title}
+              </h3>
+            </div>
+          </div>
+
+          <!-- Card Body -->
+          <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+            <div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                ${project.summary}
+              </p>
+
+              <!-- Mini KPI Row -->
+              <div class="grid grid-cols-3 gap-2 mt-5 p-3 rounded-2xl bg-slate-50 border border-slate-200/70 text-center">
+                ${project.kpis.map(kpi => `
+                  <div>
+                    <p class="font-display font-extrabold text-sm sm:text-base text-slate-900">${kpi.value}</p>
+                    <p class="text-[11px] text-slate-500 leading-tight mt-0.5">${kpi.label}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+              <div class="flex flex-wrap gap-1.5">
+                ${project.tools.slice(0, 3).map(t => `
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">${t}</span>
+                `).join('')}
+              </div>
+              <button type="button" onclick="openLightbox(${idx})" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold shadow-sm flex items-center gap-2 shrink-0 transition">
+                <span>View Details</span>
+                <i class="fa-solid fa-up-right-from-square text-xs"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    projFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        projFilterBtns.forEach(b => {
+          b.classList.remove('bg-slate-900', 'text-white', 'shadow');
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        btn.classList.remove('bg-slate-100', 'text-slate-700');
+        btn.classList.add('bg-slate-900', 'text-white', 'shadow');
+
+        renderProjects(btn.getAttribute('data-filter'));
+      });
+    });
+
+    // Initial render of projects
+    renderProjects('all');
+
+    // -------------------- 4. LIGHTBOX MODAL CONTROLS --------------------
+    const lightbox = document.getElementById('project-lightbox');
+    const lightboxClose = document.getElementById('lightbox-close');
+    const lightboxPrev = document.getElementById('lightbox-prev');
+    const lightboxNext = document.getElementById('lightbox-next');
+
+    function populateLightbox(index) {
+      activeLightboxIndex = index;
+      const project = currentFilteredProjects[index];
+      if (!project) return;
+
+      document.getElementById('lightbox-category-badge').textContent = project.category;
+      document.getElementById('lightbox-counter').textContent = `Project ${index + 1} of ${currentFilteredProjects.length}`;
+      document.getElementById('lightbox-title').textContent = project.title;
+      document.getElementById('lightbox-subtitle').textContent = project.subtitle;
+      document.getElementById('lightbox-problem').textContent = project.problem;
+      document.getElementById('lightbox-methodology').textContent = project.methodology;
+
+      // Populate Visual Mockup Banner
+      const visualEl = document.getElementById('lightbox-visual');
+      visualEl.className = `rounded-2xl p-6 sm:p-8 text-white shadow-inner bg-gradient-to-br ${project.gradient}`;
+      visualEl.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center text-2xl">
+              <i class="fa-solid ${project.icon}"></i>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-wider text-white/80 font-semibold">Interactive Dashboard Showcase</span>
+              <p class="font-display font-bold text-lg">${project.metricBadge}</p>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-black/25 text-xs font-mono w-fit">Verified Case Study</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          ${project.kpis.map(kpi => `
+            <div class="bg-white/15 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+              <p class="text-xs text-white/80">${kpi.label}</p>
+              <p class="font-display text-2xl font-extrabold mt-1">${kpi.value}</p>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      // Populate Insights List
+      document.getElementById('lightbox-insights').innerHTML = project.insights.map(item => `
+        <li class="flex items-start gap-2.5">
+          <i class="fa-solid fa-circle-check text-emerald-600 mt-1 shrink-0"></i>
+          <span>${item}</span>
+        </li>
+      `).join('');
+
+      // Populate Tools Badges
+      document.getElementById('lightbox-tools').innerHTML = project.tools.map(tool => `
+        <span class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-semibold border border-indigo-100">
+          ${tool}
+        </span>
+      `).join('');
+    }
+
+    window.openLightbox = function(index) {
+      populateLightbox(index);
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    };
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    lightboxPrev.addEventListener('click', () => {
+      const prevIdx = (activeLightboxIndex - 1 + currentFilteredProjects.length) % currentFilteredProjects.length;
+      populateLightbox(prevIdx);
+    });
+
+    lightboxNext.addEventListener('click', () => {
+      const nextIdx = (activeLightboxIndex + 1) % currentFilteredProjects.length;
+      populateLightbox(nextIdx);
+    });
+
+    // Keyboard navigation for Lightbox (Escape, Left, Right)
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') lightboxPrev.click();
+      if (e.key === 'ArrowRight') lightboxNext.click();
+    });
+
+    // -------------------- 5. CONTACT US FORM VALIDATION & SUBMISSION --------------------
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const subject = document.getElementById('contact-subject').value;
+      const message = document.getElementById('contact-message').value.trim();
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (!name || !email || !message) {
+        formFeedback.className = 'p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-700 border border-rose-200 block';
+        formFeedback.innerHTML = '<i class="fa-solid fa-circle-exclamation mr-2"></i>Please complete all required fields before submitting.';
+        return;
+      }
+
+      if (!emailRegex.test(email)) {
+        formFeedback.className = 'p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-700 border border-rose-200 block';
+        formFeedback.innerHTML = '<i class="fa-solid fa-circle-exclamation mr-2"></i>Please enter a valid email address.';
+        return;
+      }
+
+      // Show success confirmation message
+      formFeedback.className = 'p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200 block';
+      formFeedback.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600 mr-2"></i>Thank you, <strong>${name}</strong>! Your inquiry regarding <em>"${subject}"</em> has been received by Sonrat Shreya.`;
+
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>

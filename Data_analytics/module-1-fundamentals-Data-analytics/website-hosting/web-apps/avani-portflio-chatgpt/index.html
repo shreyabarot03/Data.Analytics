@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sonrat Shreya — Data Analytics portfolio, skills, projects and contact information." />
+  <title>Sonrat Shreya | Data Analytics Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: { ink: '#101828', brand: '#635bff', mint: '#b8f3df' },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] } } }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #f7f8fc; }
+    .glass { background: rgba(255,255,255,.82); backdrop-filter: blur(14px); }
+    .skill-fill { width: 0; transition: width 1.2s ease; }
+    .project-card { transition: transform .25s ease, box-shadow .25s ease; }
+    .project-card:hover { transform: translateY(-5px); box-shadow: 0 20px 45px rgba(16,24,40,.10); }
+    .modal { display: none; }
+    .modal.open { display: flex; }
+    .nav-open { display: flex !important; }
+  </style>
+</head>
+<body class="font-sans text-slate-800 antialiased">
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/70 bg-white/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+      <a href="#home" class="text-lg font-black tracking-tight text-ink">SS<span class="text-brand">.</span></a>
+      <button id="menuBtn" class="rounded-lg border border-slate-200 p-2 md:hidden" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div id="navLinks" class="absolute left-0 right-0 top-full hidden flex-col gap-1 border-b border-slate-200 bg-white p-5 md:static md:flex md:flex-row md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0">
+        <a class="navlink py-2 text-sm font-semibold hover:text-brand" href="#about">About</a>
+        <a class="navlink py-2 text-sm font-semibold hover:text-brand" href="#skills">Skills</a>
+        <a class="navlink py-2 text-sm font-semibold hover:text-brand" href="#projects">Projects</a>
+        <a class="navlink py-2 text-sm font-semibold hover:text-brand" href="#roles">Analytics roles</a>
+        <a class="navlink py-2 text-sm font-semibold hover:text-brand" href="#education">Education</a>
+        <a href="#contact" class="mt-2 rounded-full bg-brand px-5 py-2.5 text-center text-sm font-bold text-white hover:bg-indigo-700 md:mt-0">Contact me</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative overflow-hidden">
+      <div class="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-violet-200/60 blur-3xl"></div>
+      <div class="absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl"></div>
+      <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 md:grid-cols-2 md:py-28 lg:px-8">
+        <div>
+          <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-violet-200 bg-white/80 px-4 py-2 text-xs font-bold uppercase tracking-[.18em] text-brand">
+            <span class="h-2 w-2 rounded-full bg-emerald-500"></span> Data Analytics Portfolio
+          </p>
+          <h1 class="max-w-2xl text-5xl font-black leading-[1.08] tracking-tight text-ink sm:text-6xl">Hello, I'm <span class="text-brand">Sonrat Shreya.</span></h1>
+          <h2 class="mt-5 text-2xl font-bold text-slate-700 sm:text-3xl">Aspiring Data Analyst</h2>
+          <p class="mt-5 max-w-xl text-base leading-8 text-slate-600">I turn raw data into clear insights, useful dashboards and confident business decisions. I have <strong class="text-ink">6 months of experience</strong> developing practical data analysis skills and project work.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" class="rounded-full bg-brand px-6 py-3 text-sm font-bold text-white shadow-lg shadow-indigo-200 hover:bg-indigo-700">Explore projects</a>
+            <a href="#contact" class="rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-ink hover:border-brand hover:text-brand">Let's connect</a>
+          </div>
+          <div class="mt-10 flex flex-wrap gap-8 border-t border-slate-200 pt-7">
+            <div><p class="text-3xl font-black text-ink">06<span class="text-brand">+</span></p><p class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500">Months experience</p></div>
+            <div><p class="text-3xl font-black text-ink">05<span class="text-brand">+</span></p><p class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500">Sample projects</p></div>
+            <div><p class="text-3xl font-black text-ink">10<span class="text-brand">+</span></p><p class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500">Core skills</p></div>
+          </div>
+        </div>
+        <div class="mx-auto w-full max-w-md">
+          <div class="glass relative rounded-[2rem] border border-white p-5 shadow-2xl shadow-slate-300/50">
+            <div class="rounded-[1.5rem] bg-ink p-8 text-white">
+              <div class="flex items-center justify-between"><span class="text-xs font-bold uppercase tracking-[.2em] text-slate-300">Insight mindset</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs">01 / 04</span></div>
+              <div class="my-10">
+                <div class="mb-3 flex items-end justify-between"><span class="text-sm text-slate-300">Data to decisions</span><span class="text-4xl font-black text-mint">100%</span></div>
+                <div class="h-2 rounded-full bg-white/15"><div class="h-2 w-full rounded-full bg-mint"></div></div>
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="rounded-2xl bg-white/10 p-4"><p class="text-2xl">📊</p><p class="mt-3 text-sm font-bold">Visualize</p><p class="mt-1 text-xs text-slate-300">Make data clear</p></div>
+                <div class="rounded-2xl bg-white/10 p-4"><p class="text-2xl">🔎</p><p class="mt-3 text-sm font-bold">Discover</p><p class="mt-1 text-xs text-slate-300">Find patterns</p></div>
+                <div class="rounded-2xl bg-white/10 p-4"><p class="text-2xl">🧹</p><p class="mt-3 text-sm font-bold">Prepare</p><p class="mt-1 text-xs text-slate-300">Clean reliable data</p></div>
+                <div class="rounded-2xl bg-white/10 p-4"><p class="text-2xl">💡</p><p class="mt-3 text-sm font-bold">Recommend</p><p class="mt-1 text-xs text-slate-300">Support decisions</p></div>
+              </div>
+            </div>
+            <div class="absolute -bottom-5 -left-5 rounded-2xl bg-mint px-5 py-3 font-bold text-ink shadow-lg">Curious. Analytical. Focused.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+      <div class="grid gap-12 md:grid-cols-[.8fr_1.2fr]">
+        <div><p class="text-sm font-bold uppercase tracking-[.2em] text-brand">A little about me</p><h2 class="mt-3 text-4xl font-black tracking-tight text-ink">Making data <span class="text-brand">meaningful.</span></h2></div>
+        <div class="text-base leading-8 text-slate-600">
+          <p>I'm Sonrat Shreya, an aspiring data analytics professional with six months of experience and a strong interest in solving business problems through data. I enjoy working through the full analytics process: understanding a question, preparing data, exploring trends, building visual reports and communicating findings.</p>
+          <p class="mt-4">My portfolio showcases practice projects and example business scenarios. Project descriptions below are starter examples—replace them with your own datasets, results, screenshots and repository links before publishing.</p>
+          <div class="mt-7 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-slate-200 bg-white p-5"><p class="font-bold text-ink">My approach</p><p class="mt-2 text-sm leading-6 text-slate-600">Ask the right question, validate the data, then communicate the insight simply.</p></div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-5"><p class="font-bold text-ink">What I value</p><p class="mt-2 text-sm leading-6 text-slate-600">Accuracy, curiosity, clear storytelling and continuous learning.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="bg-white py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="max-w-2xl"><p class="text-sm font-bold uppercase tracking-[.2em] text-brand">Skills navigator</p><h2 class="mt-3 text-4xl font-black tracking-tight text-ink">My analytics toolkit</h2><p class="mt-4 leading-7 text-slate-600">Illustrative self-ratings to help visitors scan your toolkit. Adjust each percentage to match your real proficiency.</p></div>
+        <div class="mt-12 grid gap-10 md:grid-cols-2">
+          <div class="space-y-7">
+            <div class="skill" data-level="85"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">Microsoft Excel</span><span class="font-bold text-brand">85%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-brand"></div></div></div>
+            <div class="skill" data-level="80"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">SQL</span><span class="font-bold text-brand">80%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-brand"></div></div></div>
+            <div class="skill" data-level="75"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">Power BI</span><span class="font-bold text-brand">75%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-brand"></div></div></div>
+            <div class="skill" data-level="70"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">Python (Pandas)</span><span class="font-bold text-brand">70%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-brand"></div></div></div>
+          </div>
+          <div class="space-y-7">
+            <div class="skill" data-level="75"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">Data cleaning</span><span class="font-bold text-brand">75%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-emerald-500"></div></div></div>
+            <div class="skill" data-level="70"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">Data visualization</span><span class="font-bold text-brand">70%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-emerald-500"></div></div></div>
+            <div class="skill" data-level="65"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">Statistics</span><span class="font-bold text-brand">65%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-emerald-500"></div></div></div>
+            <div class="skill" data-level="70"><div class="mb-2 flex justify-between"><span class="font-bold text-ink">Communication & storytelling</span><span class="font-bold text-brand">70%</span></div><div class="h-3 overflow-hidden rounded-full bg-slate-100"><div class="skill-fill h-full rounded-full bg-emerald-500"></div></div></div>
+          </div>
+        </div>
+        <div class="mt-12 flex flex-wrap gap-2"><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Excel</span><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">SQL</span><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Power BI</span><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Python</span><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Pandas</span><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Matplotlib</span><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Statistics</span><span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Data storytelling</span></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+      <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><p class="text-sm font-bold uppercase tracking-[.2em] text-brand">Selected work</p><h2 class="mt-3 text-4xl font-black tracking-tight text-ink">Analytics projects</h2><p class="mt-4 max-w-xl leading-7 text-slate-600">Explore sample project concepts. Open each card for the problem, workflow and tools used.</p></div><span class="text-sm font-semibold text-slate-500">01 — 05 / Portfolio</span></div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="project-card overflow-hidden rounded-3xl border border-slate-200 bg-white">
+          <div class="flex h-44 items-center justify-center bg-gradient-to-br from-violet-100 to-indigo-200"><div class="text-center"><div class="text-5xl">📈</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-indigo-700">Sales intelligence</p></div></div>
+          <div class="p-6"><p class="text-xs font-bold uppercase tracking-wider text-brand">Power BI · Excel</p><h3 class="mt-2 text-xl font-black text-ink">Retail Sales Dashboard</h3><p class="mt-3 text-sm leading-6 text-slate-600">A sample dashboard concept to monitor revenue, product performance and regional trends.</p><button class="project-open mt-5 text-sm font-bold text-brand hover:underline" data-project="sales">View project details →</button></div>
+        </article>
+        <article class="project-card overflow-hidden rounded-3xl border border-slate-200 bg-white">
+          <div class="flex h-44 items-center justify-center bg-gradient-to-br from-emerald-100 to-teal-200"><div class="text-center"><div class="text-5xl">🧾</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-teal-800">Customer insights</p></div></div>
+          <div class="p-6"><p class="text-xs font-bold uppercase tracking-wider text-brand">SQL · Python</p><h3 class="mt-2 text-xl font-black text-ink">Customer Segmentation</h3><p class="mt-3 text-sm leading-6 text-slate-600">An example analysis grouping customers by purchase behavior and engagement.</p><button class="project-open mt-5 text-sm font-bold text-brand hover:underline" data-project="customer">View project details →</button></div>
+        </article>
+        <article class="project-card overflow-hidden rounded-3xl border border-slate-200 bg-white">
+          <div class="flex h-44 items-center justify-center bg-gradient-to-br from-amber-100 to-orange-200"><div class="text-center"><div class="text-5xl">🛒</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-orange-800">Business analysis</p></div></div>
+          <div class="p-6"><p class="text-xs font-bold uppercase tracking-wider text-brand">Excel · Power BI</p><h3 class="mt-2 text-xl font-black text-ink">E-commerce Performance</h3><p class="mt-3 text-sm leading-6 text-slate-600">A starter project for studying orders, average order value and product categories.</p><button class="project-open mt-5 text-sm font-bold text-brand hover:underline" data-project="commerce">View project details →</button></div>
+        </article>
+        <article class="project-card overflow-hidden rounded-3xl border border-slate-200 bg-white">
+          <div class="flex h-44 items-center justify-center bg-gradient-to-br from-sky-100 to-blue-200"><div class="text-center"><div class="text-5xl">🌦️</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-blue-800">Trend analysis</p></div></div>
+          <div class="p-6"><p class="text-xs font-bold uppercase tracking-wider text-brand">Python · Pandas</p><h3 class="mt-2 text-xl font-black text-ink">Weather Data Exploration</h3><p class="mt-3 text-sm leading-6 text-slate-600">An exploratory analysis of temperature, rainfall and seasonal patterns.</p><button class="project-open mt-5 text-sm font-bold text-brand hover:underline" data-project="weather">View project details →</button></div>
+        </article>
+        <article class="project-card overflow-hidden rounded-3xl border border-slate-200 bg-white">
+          <div class="flex h-44 items-center justify-center bg-gradient-to-br from-pink-100 to-rose-200"><div class="text-center"><div class="text-5xl">👥</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-rose-800">People analytics</p></div></div>
+          <div class="p-6"><p class="text-xs font-bold uppercase tracking-wider text-brand">Excel · SQL</p><h3 class="mt-2 text-xl font-black text-ink">HR Attrition Overview</h3><p class="mt-3 text-sm leading-6 text-slate-600">A sample workforce analysis exploring attrition patterns and employee trends.</p><button class="project-open mt-5 text-sm font-bold text-brand hover:underline" data-project="hr">View project details →</button></div>
+        </article>
+      </div>
+      <p class="mt-6 text-xs leading-5 text-slate-500">Portfolio note: these are illustrative project descriptions, not claims of completed client work. Replace them with your actual project details and outcomes.</p>
+    </section>
+
+    <!-- Analytics roles -->
+    <section id="roles" class="bg-ink py-20 text-white">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="max-w-2xl"><p class="text-sm font-bold uppercase tracking-[.2em] text-mint">Inside a company</p><h2 class="mt-3 text-4xl font-black tracking-tight">What does a Data Analyst do?</h2><p class="mt-4 leading-7 text-slate-300">Data analysts help teams make evidence-based decisions. Their day-to-day work often connects business questions with trustworthy data and understandable recommendations.</p></div>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><span class="text-2xl">🎯</span><h3 class="mt-4 font-bold">Understand business needs</h3><p class="mt-2 text-sm leading-6 text-slate-300">Meet stakeholders, define KPIs and translate questions into analysis tasks.</p></div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><span class="text-2xl">🗃️</span><h3 class="mt-4 font-bold">Collect & query data</h3><p class="mt-2 text-sm leading-6 text-slate-300">Retrieve data from databases, spreadsheets, applications and other sources.</p></div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><span class="text-2xl">🧽</span><h3 class="mt-4 font-bold">Clean & validate</h3><p class="mt-2 text-sm leading-6 text-slate-300">Handle missing values, duplicates and inconsistent formats; check data quality.</p></div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><span class="text-2xl">🔬</span><h3 class="mt-4 font-bold">Analyze patterns</h3><p class="mt-2 text-sm leading-6 text-slate-300">Use SQL, spreadsheets, statistics or Python to investigate trends and causes.</p></div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><span class="text-2xl">📊</span><h3 class="mt-4 font-bold">Build reports</h3><p class="mt-2 text-sm leading-6 text-slate-300">Create dashboards and visualizations in tools such as Power BI or Tableau.</p></div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><span class="text-2xl">🗣️</span><h3 class="mt-4 font-bold">Explain recommendations</h3><p class="mt-2 text-sm leading-6 text-slate-300">Present findings, explain limitations and help teams decide what to do next.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+      <div class="max-w-2xl"><p class="text-sm font-bold uppercase tracking-[.2em] text-brand">Learning journey</p><h2 class="mt-3 text-4xl font-black tracking-tight text-ink">Education</h2><p class="mt-4 leading-7 text-slate-600">Add your official school, college, course names and completion years in the editable fields below.</p></div>
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        <div class="rounded-3xl border border-slate-200 bg-white p-7"><p class="text-sm font-bold text-brand">10th Standard</p><h3 class="mt-3 text-xl font-black text-ink">Secondary School</h3><p class="mt-3 text-sm leading-6 text-slate-600">School name: <strong class="text-slate-800">[Add school name]</strong></p><p class="mt-1 text-sm text-slate-600">Year: [Add year] · Result: [Add percentage/grade]</p></div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-7"><p class="text-sm font-bold text-brand">12th Standard</p><h3 class="mt-3 text-xl font-black text-ink">Higher Secondary</h3><p class="mt-3 text-sm leading-6 text-slate-600">School name: <strong class="text-slate-800">[Add school name]</strong></p><p class="mt-1 text-sm text-slate-600">Stream: [Add stream] · Year: [Add year]</p></div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-7"><p class="text-sm font-bold text-brand">Graduation</p><h3 class="mt-3 text-xl font-black text-ink">Bachelor's Degree</h3><p class="mt-3 text-sm leading-6 text-slate-600">Degree/college: <strong class="text-slate-800">[Add degree and college]</strong></p><p class="mt-1 text-sm text-slate-600">Specialization: [Add subject] · Year: [Add year]</p></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-violet-50 py-20">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 md:grid-cols-2 lg:px-8">
+        <div><p class="text-sm font-bold uppercase tracking-[.2em] text-brand">Get in touch</p><h2 class="mt-3 text-4xl font-black tracking-tight text-ink">Let's talk about data.</h2><p class="mt-5 max-w-md leading-8 text-slate-600">Have an opportunity, project idea or question? Send a message using the form. Add your real email and professional links before publishing.</p>
+          <div class="mt-8 space-y-4 text-sm"><p><strong class="text-ink">Email:</strong> <a class="text-brand hover:underline" href="mailto:your.email@example.com">your.email@example.com</a> <span class="text-slate-400">(replace this)</span></p><p><strong class="text-ink">LinkedIn:</strong> <a class="text-brand hover:underline" href="#" target="_blank" rel="noreferrer">Add your LinkedIn profile</a></p><p><strong class="text-ink">GitHub:</strong> <a class="text-brand hover:underline" href="#" target="_blank" rel="noreferrer">Add your GitHub profile</a></p></div>
+        </div>
+        <form id="contactForm" class="rounded-3xl border border-violet-100 bg-white p-7 shadow-xl shadow-violet-100/70">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="text-sm font-bold text-ink">Your name<input required name="name" class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-brand focus:ring-2 focus:ring-violet-100" placeholder="Full name" /></label>
+            <label class="text-sm font-bold text-ink">Email address<input required type="email" name="email" class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-brand focus:ring-2 focus:ring-violet-100" placeholder="name@example.com" /></label>
+          </div>
+          <label class="mt-5 block text-sm font-bold text-ink">Subject<input required name="subject" class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-brand focus:ring-2 focus:ring-violet-100" placeholder="How can I help?" /></label>
+          <label class="mt-5 block text-sm font-bold text-ink">Message<textarea required name="message" rows="5" class="mt-2 w-full resize-y rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-brand focus:ring-2 focus:ring-violet-100" placeholder="Write your message..."></textarea></label>
+          <button class="mt-6 w-full rounded-full bg-brand px-6 py-3.5 text-sm font-bold text-white hover:bg-indigo-700" type="submit">Prepare email message →</button>
+          <p id="formStatus" class="mt-3 text-xs leading-5 text-slate-500">This demo opens your email app; it does not store or send form data on a server.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-ink px-5 py-8 text-center text-sm text-slate-400"><p>© <span id="year"></span> Sonrat Shreya. Built with HTML, Tailwind CSS and JavaScript.</p><a href="#home" class="mt-2 inline-block font-semibold text-mint hover:underline">Back to top ↑</a></footer>
+
+  <!-- Project lightbox -->
+  <div id="projectModal" class="modal fixed inset-0 z-50 items-center justify-center bg-slate-950/70 p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl bg-white p-7 shadow-2xl sm:p-9">
+      <button id="closeModal" class="absolute right-5 top-5 rounded-full bg-slate-100 px-3 py-2 text-xl leading-none text-slate-700 hover:bg-slate-200" aria-label="Close project details">×</button>
+      <p class="text-xs font-bold uppercase tracking-[.2em] text-brand">Project showcase</p>
+      <h2 id="modalTitle" class="mt-3 pr-8 text-2xl font-black text-ink"></h2>
+      <p id="modalTools" class="mt-2 text-sm font-bold text-brand"></p>
+      <div class="mt-6 space-y-4 text-sm leading-7 text-slate-600"><div><h3 class="font-bold text-ink">Business question</h3><p id="modalProblem"></p></div><div><h3 class="font-bold text-ink">Workflow</h3><p id="modalWorkflow"></p></div><div><h3 class="font-bold text-ink">Expected deliverable</h3><p id="modalOutcome"></p></div></div>
+      <p class="mt-6 rounded-xl bg-amber-50 p-4 text-xs leading-5 text-amber-900">Sample brief only. Replace with the dataset, analysis, screenshots and verified findings from your actual project.</p>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('nav-open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    document.querySelectorAll('.navlink').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('nav-open'); menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Animate skill bars when they enter the viewport.
+    const skillObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const fill = entry.target.querySelector('.skill-fill');
+          fill.style.width = entry.target.dataset.level + '%';
+          skillObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.35 });
+    document.querySelectorAll('.skill').forEach(skill => skillObserver.observe(skill));
+
+    const projectDetails = {
+      sales: { title: 'Retail Sales Dashboard', tools: 'Power BI · Excel · Power Query',
+        problem: 'Which products, categories and regions contribute most to sales, and how does performance change over time?',
+        workflow: 'Import a sales dataset, inspect data quality, remove duplicates, standardize dates and categories, create measures for revenue and order count, then design interactive KPI cards and charts.',
+        outcome: 'A dashboard concept for tracking revenue, monthly trends, category performance and regional comparisons.' },
+      customer: { title: 'Customer Segmentation', tools: 'SQL · Python · Pandas',
+        problem: 'Can customers be grouped into useful segments based on order frequency, spending and recency?',
+        workflow: 'Query transaction records, aggregate customer-level metrics, handle missing values and explore segment distributions. Document assumptions and validate segment sizes.',
+        outcome: 'A customer summary and segment profile that can help a marketing team tailor engagement.' },
+      commerce: { title: 'E-commerce Performance', tools: 'Excel · Power BI',
+        problem: 'What is happening across orders, average order value, product categories and returns?',
+        workflow: 'Prepare order and product tables, calculate core KPIs, compare performance over time and build filterable report pages.',
+        outcome: 'A concise performance report to help identify strong categories and areas needing investigation.' },
+      weather: { title: 'Weather Data Exploration', tools: 'Python · Pandas · Matplotlib',
+        problem: 'What seasonal patterns appear in temperature and rainfall observations?',
+        workflow: 'Load time-series observations, parse dates, check missing readings, calculate monthly summaries and visualize trends and distributions.',
+        outcome: 'An exploratory notebook with clear charts and notes about seasonal variation and data limitations.' },
+      hr: { title: 'HR Attrition Overview', tools: 'Excel · SQL · Power BI',
+        problem: 'How does employee attrition vary across departments, tenure bands and other available workforce attributes?',
+        workflow: 'Validate employee records, define attrition metrics, compare groups carefully and create privacy-conscious summary visuals.',
+        outcome: 'A workforce overview that helps HR teams decide where further investigation may be useful.' }
+    };
+    const modal = document.getElementById('projectModal');
+    function closeModal() { modal.classList.remove('open'); document.body.style.overflow = ''; }
+    document.querySelectorAll('.project-open').forEach(button => button.addEventListener('click', () => {
+      const data = projectDetails[button.dataset.project];
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalTools').textContent = data.tools;
+      document.getElementById('modalProblem').textContent = data.problem;
+      document.getElementById('modalWorkflow').textContent = data.workflow;
+      document.getElementById('modalOutcome').textContent = data.outcome;
+      modal.classList.add('open'); document.body.style.overflow = 'hidden';
+      document.getElementById('closeModal').focus();
+    }));
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeModal(); });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const form = new FormData(event.currentTarget);
+      const subject = encodeURIComponent(form.get('subject'));
+      const body = encodeURIComponent(`Name: ${form.get('name')}\nEmail: ${form.get('email')}\n\n${form.get('message')}`);
+      // Replace this address with the portfolio owner's real email.
+      window.location.href = `mailto:your.email@example.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
